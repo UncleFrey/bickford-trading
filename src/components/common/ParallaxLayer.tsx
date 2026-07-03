@@ -1,5 +1,7 @@
-import { motion, useScroll, useTransform, MotionValue } from "framer-motion";
-import { ReactNode, useRef } from "react";
+import { motion, useScroll, useTransform } from "framer-motion";
+import type { MotionValue } from "framer-motion";
+import { useRef } from "react";
+import type { ReactNode } from "react";
 
 interface ParallaxLayerProps {
   /** Negative = drifts up faster than scroll (background), positive = drifts down (foreground). */
