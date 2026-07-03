@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-line;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-void text-offwhite font-body antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display uppercase tracking-wide;
+  }
+  ::selection {
+    @apply bg-hydraulic text-offwhite;
+  }
+  :focus-visible {
+    outline: 2px solid #F4A100;
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  /* eyebrow / spec label, e.g. "SPEC-01" tags above headings */
+  .spec-label {
+    @apply font-mono text-xs tracking-[0.25em] text-hydraulic uppercase;
+  }
+
+  .schematic-bg {
+    background-image: theme("backgroundImage.grid-schematic");
+    background-size: theme("backgroundSize.grid");
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-hydraulic hover:bg-hydraulicDark
+      text-offwhite font-display uppercase tracking-wide px-6 py-3
+      transition-colors duration-200 clip-bolt;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border border-silver/40 hover:border-hydraulic
+      text-offwhite font-display uppercase tracking-wide px-6 py-3
+      transition-colors duration-200;
+  }
+
+  /* clipped corner — a bolted steel-plate silhouette used on CTAs/cards */
+  .clip-bolt {
+    clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
