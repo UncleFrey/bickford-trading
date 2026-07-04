@@ -22,21 +22,27 @@ export default function Footer() {
             <p className="spec-label mb-4">Contact</p>
             <ul className="space-y-3 text-sm text-silver">
               <li className="flex items-center gap-3">
-                <MapPin size={16} className="shrink-0 text-hydraulic" />
-                Chiredzi, Zimbabwe
-              </li>
-              <li className="flex items-center gap-3">
                 <Phone size={16} className="shrink-0 text-hydraulic" />
-                <a href="tel:+263000000000" className="hover:text-hydraulic">
-                  +263 00 000 0000
+                <a href="tel:+263772272556" className="hover:text-hydraulic">
+                  +263 77-227-2556
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={16} className="shrink-0 text-hydraulic" />
-                <a href="mailto:info@bickfordtrading.co.zw" className="hover:text-hydraulic">
-                  info@bickfordtrading.co.zw
+                <a href="mailto:bickfordtrading@gmail.com" className="hover:text-hydraulic">
+                  bickfordtrading@gmail.com
                 </a>
               </li>
+                <iframe
+                  title="Bickford Trading location"
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1044.9308088118353!2d31.680124716148548!3d-21.044285720428253!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2szw!4v1783123180567!5m2!1sen!2szw"
+                  width="100%"
+                  height="420"
+                  style={{ border: 0, filter: "grayscale(1) invert(0.92) contrast(0.9)" }}
+                  loading="lazy"
+                  allowFullScreen
+                  referrerPolicy="strict-origin-when-cross-origin"
+                />
             </ul>
           </div>
 
